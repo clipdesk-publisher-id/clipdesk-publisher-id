@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: clipdesk-publisher-id
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: BASE_URL
+        sync: false
+      - key: TIKTOK_CLIENT_KEY
+        sync: false
+      - key: TIKTOK_CLIENT_SECRET
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

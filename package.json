@@ -1,0 +1,1 @@
+{"engines":{"node":">=18"},"name":"clipdesk-publisher-id","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
